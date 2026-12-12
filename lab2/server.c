@@ -122,7 +122,7 @@ int main(void) {
                     close(client_fd);
                     client_fd = -1;
                 } else {
-                    if (errno != EINTR && errno != EAGAIN) {
+                    if (errno != EINTR) {
                         perror("read");
                         close(client_fd);
                         client_fd = -1;
